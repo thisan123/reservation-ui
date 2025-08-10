@@ -41,7 +41,7 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
-  
+
   /* Storybook-compatible design tokens */
   --color-storybook-primary: #555ab9;
   --color-storybook-primary-hover: #4a4fa3;

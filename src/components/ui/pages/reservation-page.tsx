@@ -59,7 +59,9 @@ export const ReservationPage: React.FC<ReservationPageProps> = ({ className = ''
               <p className="text-gray-600 mb-6 leading-relaxed">
                 Book your table instantly with real-time availability. No waiting, no phone calls required.
               </p>
-              <Button primary label="Start Booking" onClick={() => console.log('Start booking')} />
+              <Button onClick={() => console.log('Start booking')}>
+                Start Booking
+              </Button>
             </div>
 
             <div className="bg-white p-8 rounded-lg shadow-lg text-center">
@@ -74,7 +76,9 @@ export const ReservationPage: React.FC<ReservationPageProps> = ({ className = ''
               <p className="text-gray-600 mb-6 leading-relaxed">
                 Discover hand-picked restaurants with verified reviews and ratings from real diners.
               </p>
-              <Button label="Explore Restaurants" onClick={() => console.log('Explore restaurants')} />
+              <Button variant="outline" onClick={() => console.log('Explore restaurants')}>
+                Explore Restaurants
+              </Button>
             </div>
 
             <div className="bg-white p-8 rounded-lg shadow-lg text-center">
@@ -89,7 +93,9 @@ export const ReservationPage: React.FC<ReservationPageProps> = ({ className = ''
               <p className="text-gray-600 mb-6 leading-relaxed">
                 Enjoy exclusive deals and special offers available only through our platform.
               </p>
-              <Button label="View Deals" onClick={() => console.log('View deals')} />
+              <Button variant="outline" onClick={() => console.log('View deals')}>
+                View Deals
+              </Button>
             </div>
           </div>
         </section>
