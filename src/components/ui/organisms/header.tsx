@@ -1,5 +1,4 @@
-import { Button } from './Button';
-import './header.css';
+import { Button } from '../atoms/button';
 
 type User = {
   name: string;
@@ -10,13 +9,21 @@ export interface HeaderProps {
   onLogin?: () => void;
   onLogout?: () => void;
   onCreateAccount?: () => void;
+  /** Additional CSS classes */
+  className?: string;
 }
 
-export const Header = ({ user, onLogin, onLogout, onCreateAccount }: HeaderProps) => (
-  <header>
-    <div className="storybook-header">
-      <div>
-        <svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+export const Header = ({ 
+  user, 
+  onLogin, 
+  onLogout, 
+  onCreateAccount,
+  className = ''
+}: HeaderProps) => (
+  <header className={className}>
+    <div className="flex justify-between items-center border-b border-black/10 px-5 py-4 font-[family-name:var(--font-storybook)]">
+      <div className="flex items-center">
+        <svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" className="inline-block align-top">
           <g fill="none" fillRule="evenodd">
             <path
               d="M10 0h12a10 10 0 0110 10v12a10 10 0 01-10 10H10A10 10 0 010 22V10A10 10 0 0110 0z"
@@ -32,13 +39,15 @@ export const Header = ({ user, onLogin, onLogout, onCreateAccount }: HeaderProps
             />
           </g>
         </svg>
-        <h1>Game On</h1>
+        <h1 className="inline-block align-top mx-2.5 my-1.5 font-bold text-xl leading-none">
+          Game On
+        </h1>
       </div>
-      <div>
+      <div className="flex items-center gap-2.5">
         {user ? (
           <>
-            <span className="welcome">
-              Welcome, <b>{user.name}</b>!
+            <span className="mr-2.5 text-[color:var(--color-storybook-text)] text-sm">
+              Welcome, <strong>{user.name}</strong>!
             </span>
             <Button size="small" onClick={onLogout} label="Log out" />
           </>

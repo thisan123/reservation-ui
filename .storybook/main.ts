@@ -1,4 +1,5 @@
 import type { StorybookConfig } from "@storybook/nextjs-vite";
+import path from 'path';
 
 const config: StorybookConfig = {
   "stories": [
@@ -18,6 +19,26 @@ const config: StorybookConfig = {
   },
   "staticDirs": [
     "../public"
-  ]
+  ],
+  viteFinal: async (config) => {
+    // Ensure PostCSS processes CSS files correctly
+    const postcssConfig = path.resolve(__dirname, '../postcss.config.mjs');
+    
+    config.css = {
+      ...config.css,
+      postcss: postcssConfig
+    };
+
+    // Ensure proper resolution for CSS files
+    config.resolve = {
+      ...config.resolve,
+      alias: {
+        ...config.resolve?.alias,
+        '@': path.resolve(__dirname, '../src'),
+      }
+    };
+
+    return config;
+  }
 };
 export default config;

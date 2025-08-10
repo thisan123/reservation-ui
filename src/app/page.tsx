@@ -1,8 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { Button } from "../stories/Button";
-import { Header } from "../stories/Header";
+import { Button, Header } from "../components";
 
 export default function Home() {
   const handleLogin = () => {

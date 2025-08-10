@@ -2,10 +2,10 @@ import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 
 import { expect, userEvent, within } from 'storybook/test';
 
-import { Page } from './Page';
+import { Page } from '../../../components/ui/templates/page';
 
 const meta = {
-  title: 'Example/Page',
+  title: 'Templates/Page',
   component: Page,
   parameters: {
     // More on how to position stories at: https://storybook.js.org/docs/configure/story-layout
