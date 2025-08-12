@@ -1,5 +1,5 @@
-import { TennisApp } from '@/components/ui/templates/tennis-app';
+import { ProtectedApp } from '@/components/ui/templates/protected-app';
 
 export default function HomePage() {
-  return <TennisApp />;
+  return <ProtectedApp />;
 }

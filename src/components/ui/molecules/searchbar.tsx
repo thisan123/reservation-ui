@@ -31,10 +31,11 @@ export const SearchBar = ({
       {...props}
     />
     <Button
-      primary
-      size="medium"
-      label="Search"
+      variant="default"
+      size="default"
       onClick={onSubmit}
-    />
+    >
+      Search
+    </Button>
   </div>
 );

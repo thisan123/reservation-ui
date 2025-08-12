@@ -2,6 +2,7 @@ import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from './card';
 import { Cloud, CloudRain, Sun, Wind, Thermometer, Droplets } from 'lucide-react';
 import { Weather } from '@/types/tennis';
+import { formatTime } from '@/lib/date-utils';
 
 const weatherIcons = {
   sunny: Sun,
@@ -63,7 +64,7 @@ export const WeatherWidget: React.FC<WeatherWidgetProps> = ({
                 return (
                   <div key={index} className="flex-1 text-center p-2 bg-muted rounded">
                     <div className="text-xs text-muted-foreground">
-                      {forecast.time.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
+                      {formatTime(forecast.time)}
                     </div>
                     <ForecastIcon className="w-4 h-4 mx-auto my-1" />
                     <div className="text-sm font-medium">

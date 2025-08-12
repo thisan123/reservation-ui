@@ -58,6 +58,10 @@ export { Sidebar, SidebarContent, SidebarFooter, SidebarGroup, SidebarGroupActio
 export { Table, TableBody, TableCaption, TableCell, TableFooter, TableHead, TableHeader, TableRow } from './organisms/table';
 export { Tabs, TabsContent, TabsList, TabsTrigger } from './organisms/tabs';
 
+// Authentication organisms
+export { LoginForm } from './organisms/login-form';
+export { RegisterForm } from './organisms/register-form';
+
 // Tennis-specific atoms
 export { CourtStatusBadge } from './atoms/court-status-badge';
 export { SurfaceTag } from './atoms/surface-tag';
@@ -75,5 +79,13 @@ export { CourtGrid } from './organisms/court-grid';
 export { BookingList } from './organisms/booking-list';
 export { TennisNavbar } from './organisms/tennis-navbar';
 
-// Tennis-specific templates
+// Templates
+export { ProfilePage } from './templates/profile-page';
+export { NotificationCenter } from './templates/notification-center';
+export { AuthPage } from './templates/auth-page';
+export { AuthLayout } from './templates/auth-layout';
 export { TennisApp } from './templates/tennis-app';
+export { ProtectedApp } from './templates/protected-app';
+
+// Pages
+export { ReservationPage } from './pages/reservation-page';

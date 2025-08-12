@@ -1,3 +1,5 @@
+"use client";
+
 import React from 'react';
 import { Header } from '../organisms/header';
 import { SearchBar } from '../molecules/searchbar';
